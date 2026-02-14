@@ -1,0 +1,163 @@
+:root{
+    --bg:#0E1A2B;
+    --card:#12233A;
+    --text:#FFFFFF;
+    --muted:#8A8F98;
+    --accent:#2FE6DE;
+  }
+  
+  *{ box-sizing:border-box; }
+  
+  body{
+    margin:0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 20% 10%, rgba(47,230,222,.18), transparent 60%),
+                radial-gradient(900px 500px at 80% 30%, rgba(138,143,152,.12), transparent 55%),
+                var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    display:grid;
+    place-items:center;
+    padding:24px;
+  }
+  
+  .card{
+    width:min(720px, 100%);
+    background: rgba(18,35,58,.92);
+    border:1px solid rgba(138,143,152,.25);
+    border-radius:20px;
+    padding:28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.35);
+  }
+  
+  .badge{
+    display:inline-flex;
+    gap:10px;
+    align-items:center;
+    border:1px solid rgba(47,230,222,.35);
+    color:var(--accent);
+    padding:8px 12px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:14px;
+  }
+  
+  h1{
+    margin:14px 0 6px;
+    font-size:42px;
+    letter-spacing:-0.02em;
+  }
+  
+  p{
+    margin:0;
+    color:var(--muted);
+    font-size:16px;
+    line-height:1.6;
+  }
+  
+  .actions{
+    margin-top:18px;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  
+  a.btn{
+    text-decoration:none;
+    padding:10px 14px;
+    border-radius:12px;
+    font-weight:650;
+    border:1px solid rgba(138,143,152,.28);
+    color:var(--text);
+  }
+  
+  a.btn.primary{
+    border-color: rgba(47,230,222,.55);
+    background: rgba(47,230,222,.10);
+    color: var(--accent);
+  }
+  .todoRow{
+    margin-top:16px;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  
+  #taskInput{
+    flex:1;
+    min-width:220px;
+    padding:10px 12px;
+    border-radius:12px;
+    border:1px solid rgba(138,143,152,.28);
+    background: rgba(14,26,43,.55);
+    color: var(--text);
+    outline:none;
+  }
+  
+  #taskInput::placeholder{
+    color: rgba(138,143,152,.85);
+  }
+  
+  button{
+    cursor:pointer;
+    background: transparent;
+  }
+  
+  .taskList{
+    margin:16px 0 0;
+    padding:0;
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  
+  .taskList li{
+    padding:12px 14px;
+    border-radius:14px;
+    border:1px solid rgba(138,143,152,.20);
+    background: rgba(14,26,43,.35);
+    transition: transform .08s ease;
+  }
+  
+  .taskList li:hover{
+    transform: translateY(-1px);
+  }  
+  textarea{
+    width:100%;
+    padding:10px 12px;
+    border-radius:12px;
+    border:1px solid rgba(138,143,152,.28);
+    background: rgba(14,26,43,.55);
+    color: var(--text);
+    outline:none;
+    resize: vertical;
+  }
+  
+  .noteMeta{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:6px;
+    color: rgba(138,143,152,.95);
+    font-size: 13px;
+  }
+  
+  .tag{
+    border:1px solid rgba(47,230,222,.35);
+    color: var(--accent);
+    padding:3px 8px;
+    border-radius:999px;
+  }
+  .noteActions{
+    margin-top:10px;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .noteActions button{
+    padding:8px 10px;
+    border-radius:10px;
+    border:1px solid rgba(138,143,152,.28);
+    color: var(--text);
+  }  

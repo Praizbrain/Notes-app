@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Notes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="badge">🗒️ Project 3 — Notes</div>
+
+    <h1>Notes</h1>
+    <p>Create, search, edit, and tag notes. Everything is saved.</p>
+
+    <div class="todoRow">
+      <input id="titleInput" placeholder="Title" />
+      <input id="tagsInput" placeholder="Tags (comma-separated)" />
+    </div>
+
+    <div class="todoRow">
+      <textarea id="bodyInput" placeholder="Write your note..." rows="5"></textarea>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" id="saveBtn" type="button">Save Note</button>
+      <button class="btn" id="resetBtn" type="button">Reset</button>
+    </div>
+
+    <div class="todoRow">
+      <input id="searchInput" placeholder="Search notes..." />
+    </div>
+
+    <ul id="notesList" class="taskList"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
